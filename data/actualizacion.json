@@ -1,8 +1,8 @@
 {
-  "revisado": "2026-12-17T11:51-05:00",
+  "revisado": "2026-12-18T11:28-05:00",
   "semaforo": "2026-11-19",
   "geos_inicio": "2026-11-12",
-  "clima_hasta": "2026-12-16",
+  "clima_hasta": "2026-12-17",
   "archivos": [
     "clima/clima_diario_1981_2026.parquet"
   ],
